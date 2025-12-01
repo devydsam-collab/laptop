@@ -1,0 +1,173 @@
+===============Gaming Laptop===============
+1)
+ROG Strix G18 (2024)
+G814JVR-N6014W
+
+- Windows 11 Home
+- NVIDIA® GeForce RTX™ 4060 Laptop GPU
+- Intel® Core™ i9-14900HX Processor
+- 18" 2.5K (2560 x 1600, WQXGA) 16:10 240Hz ROG Nebula Display
+- 1TB M.2 NVMe™ PCIe® 4.0 SSD storage
+
+2)
+ROG Strix G17 (2023)
+G713PV-LL034W
+
+- Windows 11 Home
+- NVIDIA® GeForce RTX™ 4060 Laptop GPU
+- AMD Ryzen™ 9 7945HX Processor
+- 17.3" WQHD (2560 x 1440) 16:9 240Hz
+- 1TB M.2 NVMe™ PCIe® 4.0 SSD storage
+
+3) 
+ROG Strix G16 (2023)
+G614JU-N3253W
+
+- Windows 11 Home
+- NVIDIA® GeForce RTX™ 4050 Laptop GPU
+- 13th Gen Intel® Core™ i7-13650HX Processor
+- 16" FHD+ (1920 x 1200, WUXGA) 16:10 165Hz
+- 512GB M.2 NVMe™ PCIe® 4.0 SSD storage
+
+4) 
+ROG Zephyrus G16 (2024) GA605
+GA605WI-QR098W
+
+- Windows 11 Home
+- NVIDIA® GeForce RTX™ 4070 Laptop GPU
+- AMD XDNA™ NPU up to 50TOPS
+- AMD Ryzen™ AI 9 HX 370 Processor
+- 16" 2.5K (2560 x 1600, WQXGA) 16:10 240Hz OLED ROG Nebula Display
+- 1TB M.2 NVMe™ PCIe® 4.0 SSD storage
+
+5) 
+ROG Zephyrus G14 (2023)
+GA402XV-N2060W
+
+- Windows 11 Home
+- NVIDIA® GeForce RTX™ 4060 Laptop GPU
+- AMD Ryzen™ 9 7940HS Processor
+- 14" QHD+ (2560 x 1600, WQXGA) 16:10 165Hz ROG Nebula Display
+- 1TB M.2 NVMe™ PCIe® 4.0 SSD storage
+
+===============Office Laptop===============
+
+1)
+16”
+ASUS Zenbook S 16 (UX5606);
+Copilot+ PC
+- Windows 11 Pro - ASUS recommends Windows 11 Pro for business
+- Up to Intel® Core™ Ultra 9 processor (Series 2)
+- Up to 32 GB LPDDR5x 8533 MHz RAM
+- Up to 2 TB PCIe® Gen 4 SSD
+- 16:10 3K ASUS Lumina OLED display
+- Thin and light:1.1cm, 1.5kg
+- 6 built-in speakers
+- WiFi 7 (802.11be)
+
+2)
+14”
+ASUS Zenbook 14 OLED (UX3405)
+
+- Windows 11 Pro - ASUS recommends Windows 11 Pro for business
+- Intel® Evo™ certified laptop
+- Up to Intel® Core™ Ultra processor
+- Thin and light:1.2kg, 14.9mm
+- 75wh battery capacity
+- Up to 14" 120Hz 3K OLED HDR display
+- Up to 32 GB memory
+- Up to 1 TB SSD
+
+3)
+14"
+ASUS Zenbook 14 Flip OLED (UP3404)
+
+-  Windows 11 Pro - ASUS recommends Windows 11 Pro for business
+-  Intel® Evo™ certified laptop
+-  Up to 13th Gen Intel® Core™ i7 processor
+-  Intel® Iris® Xe graphics
+-  Up to 1 TB PCIe 4.0 x4 with 3500 MB/s read speed
+-  Up to 16 GB LPDDR5 4800 MHz memory
+-  14" 16:10 2.8K OLED NanoEdge touchscreen
+-  High-capacity 75 Wh battery
+
+4)
+14"
+Zenbook 14X OLED (UM5401, AMD Ryzen 6000 series)
+
+- Windows 11 Pro - ASUS recommends Windows 11 Pro for business
+- Up to AMD Ryzen™ 9 6900HX Processor
+- Up to AMD Radeon™ Graphics
+- Up to 16 GB memory
+- Up to 1 TB SSD storage
+- Up to 14" 4K/UHD OLED NanoEdge touchscreen
+- NanoEdge 92% screen-to-body ratio
+- Electric Webcam Shield
+
+5)
+14.0"
+Zenbook 14X OLED (UX5400, 12th Gen Intel)
+
+- Windows 11 Pro - ASUS recommends Windows 11 Pro for business
+- Up to 12th gen Intel® Core™ i7 processor
+- Up to NVIDIA® GeForce® MX550
+- Up to 16 GB memory
+- Up to 1 TB SSD storage
+- Up to 14" 4K/UHD s
+
+===============Monitor===============
+
+1)
+ROG Strix XG259QNG
+
+ROG Strix XG259QNG gaming monitor ― 25-inch (24.5-inch viewable) FHD (1920 x 1080), 380 Hz (OC), Fast IPS, 1 ms GTG (0.3 ms minimum), HDR, DisplayWidget Center
+
+2)
+ROG Swift OLED PG27AQDP
+
+ROG Swift OLED PG27AQDP gaming monitor ― 27-inch (26.5-inch viewable) WOLED panel, 480 Hz (above 360Hz), 0.03 ms (GTG), G-SYNC® compatible, custom heatsink, ASUS OLED Care+, AI Assistant, VESA DisplayHDR™ 400 True Black, uniform brightness, 99% DCI-P3, true 10-bit color, and DisplayWidget Center
+
+3)
+ROG Strix OLED XG27ACDNG
+
+ROG Strix OLED XG27ACDNG gaming monitor ― 27-inch (26.5-inch viewable) 1440p QD-OLED panel, 360 Hz, 0.03 ms, custom heatsink, OLED Anti-flicker, ASUS OLED Care+, uniform brightness, G-SYNC® compatible, 99% DCI-P3, and DisplayWidget Center
+
+4)
+ROG Strix XG27UCG-W
+
+ROG Strix XG27UCG-W Dual mode Gaming Monitor – 27-inch 3840x2160, dual mode (4K 160Hz or FHD 320Hz), 1ms (GTG), Fast IPS, Extreme Low Motion Blur Sync, USB Type-C, G-Sync compatible (processing), DisplayWidget Center, tripod socket, HDR, Aura Sync
+
+5)
+ROG Swift OLED PG39WCDM
+
+ROG Swift OLED PG39WCDM gaming monitor ― 39-inch (3440x1440) curved OLED panel, 240 Hz (above 144Hz), 0.03 ms, G-SYNC® compatible, custom heatsink, uniform brightness, ROG Smart KVM, 90 W Type-C, ASUS DisplayWidget Center
+
+===============Accessories===============
+
+1)
+ROG Delta S Wireless
+
+Lightweight wireless gaming headset with 2.4 GHz and Bluetooth connectivity, 50 mm ASUS Essence drivers, AI Beamforming Microphones with AI Noise Cancelation, compatible with PCs, Macs, PlayStation® 5, Nintendo Switch™
+
+2)
+ROG Throne Qi
+
+ROG Throne Qi with wireless charging, 7.1 surround sound , dual USB 3.1 ports and Aura Sync
+
+3)
+ROG Clavis
+
+ROG Clavis USB-C to 3.5 mm gaming DAC with AI Noise-Canceling Mic, MQA rendering tech, ESS 9281 QUAD DAC™, audio amplifier and Aura Sync. ROG Clavis is compatible with PCs, mobile devices and laptops
+
+4)
+ROG Cetra True Wireless SpeedNova
+
+Bluetooth® and 2.4 GHz wireless gaming headphones with ROG SpeedNova wireless technology, 24-bit 96 kHz audio and Dirac Opteo™, Bone-Conduction AI Microphones, Adaptive ANC with Auto mode, up to 46-hour battery life, Hybrid Multipoint, plus ASUS Aura RGB lighting support
+
+5)
+ROG Cetra II
+
+ROG Cetra II noise-canceling in-ear gaming headphones with noise suppression microphone, Active Noise Cancelation (ANC), specially tuned ASUS Essence drivers, Aura Sync RGB lighting, and USB-C connector for ROG Phone 5, PC, mobile and Nintendo Switch
+
+
+
